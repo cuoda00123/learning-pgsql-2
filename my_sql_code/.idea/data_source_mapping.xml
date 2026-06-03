@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/devblog.sql" value="68f9c10f-56db-4062-902a-d1c1e370b67e" />
+    <file url="file://$PROJECT_DIR$/northwind-practice.sql" value="68f9c10f-56db-4062-902a-d1c1e370b67e" />
+    <file url="file://$PROJECT_DIR$/security.sql" value="68f9c10f-56db-4062-902a-d1c1e370b67e" />
+    <file url="file://$PROJECT_DIR$/syntax.sql" value="68f9c10f-56db-4062-902a-d1c1e370b67e" />
+  </component>
+</project>
